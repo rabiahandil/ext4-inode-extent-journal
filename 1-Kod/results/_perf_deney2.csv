@@ -1,0 +1,11 @@
+deney,test,tekrar,deger,birim,ek
+deney2_extent,okuma_30MB_bitisik,1,82.267,ms,extent_sayisi=1
+deney2_extent,okuma_30MB_parcali,1,269.324,ms,extent_sayisi=460
+deney2_extent,okuma_30MB_bitisik,2,29.858,ms,extent_sayisi=1
+deney2_extent,okuma_30MB_parcali,2,313.848,ms,extent_sayisi=464
+deney2_extent,okuma_30MB_bitisik,3,32.007,ms,extent_sayisi=1
+deney2_extent,okuma_30MB_parcali,3,263.885,ms,extent_sayisi=461
+deney2_extent,okuma_30MB_bitisik,4,32.255,ms,extent_sayisi=1
+deney2_extent,okuma_30MB_parcali,4,362.482,ms,extent_sayisi=480
+deney2_extent,okuma_30MB_bitisik,5,46.474,ms,extent_sayisi=1
+deney2_extent,okuma_30MB_parcali,5,133.814,ms,extent_sayisi=457

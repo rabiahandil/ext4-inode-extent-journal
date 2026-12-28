@@ -1,0 +1,16 @@
+===== CALISMA ORTAMI =====
+Tarih     : Sun Dec  6 16:02:24 +03 2026
+Isletim s.: Ubuntu 26.04.1 LTS
+Cekirdek  : 6.6.87.2-microsoft-standard-WSL2
+Sanallastirma: WSL2 (Windows Subsystem for Linux, hafif Hyper-V sanal makinesi)
+
+[tamam] mkfs.ext4 -> /usr/sbin/mkfs.ext4
+[tamam] dumpe2fs -> /usr/sbin/dumpe2fs
+[tamam] debugfs -> /usr/sbin/debugfs
+[tamam] e2fsck -> /usr/sbin/e2fsck
+[tamam] filefrag -> /usr/sbin/filefrag
+[tamam] stat -> /usr/bin/stat
+[tamam] python3 -> /usr/bin/python3
+
+debugfs 1.47.2 (1-Jan-2025)
+Python 3.14.4

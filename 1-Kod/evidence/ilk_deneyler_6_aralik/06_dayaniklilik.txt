@@ -1,0 +1,73 @@
+===== DENEY 1: Elektrik kesintisi =====
+Arka planda surekli dosya yaziliyor...
+>>> FIS CEKILDI: diskin o anki hali olcum/kesinti.img olarak alindi
+
+--- Kesinti anindaki disk durumu (needs_recovery = journal'da yarim is var):
+Filesystem features:      has_journal ext_attr resize_inode dir_index orphan_file filetype needs_recovery extent 64bit flex_bg metadata_csum_seed sparse_super large_file huge_file dir_nlink extra_isize metadata_csum orphan_present
+Filesystem state:         clean
+
+--- Journal (gunluk) icerigi, ilk satirlar:
+Journal starts at block 959, transaction 185
+Found expected sequence 185, type 1 (descriptor block) at block 959
+Found expected sequence 185, type 2 (commit block) at block 967
+Found expected sequence 186, type 1 (descriptor block) at block 968
+Found expected sequence 186, type 2 (commit block) at block 976
+Found expected sequence 187, type 1 (descriptor block) at block 977
+Found expected sequence 187, type 2 (commit block) at block 985
+Found expected sequence 188, type 1 (descriptor block) at block 986
+Found expected sequence 188, type 2 (commit block) at block 994
+Found expected sequence 189, type 1 (descriptor block) at block 995
+Found expected sequence 189, type 2 (commit block) at block 1003
+Found expected sequence 190, type 1 (descriptor block) at block 1004
+Found expected sequence 190, type 2 (commit block) at block 1012
+Found expected sequence 191, type 1 (descriptor block) at block 1013
+Found expected sequence 191, type 2 (commit block) at block 1021
+
+--- e2fsck ile kurtarma (journal yeniden oynatiliyor):
+e2fsck 1.47.2 (1-Jan-2025)
+olcum/kesinti.img: recovering journal
+Pass 1: Checking inodes, blocks, and sizes
+Pass 2: Checking directory structure
+Pass 3: Checking directory connectivity
+Pass 4: Checking reference counts
+Pass 5: Checking group summary information
+Free blocks count wrong (22922, counted=17889).
+Fix? yes
+
+Free inodes count wrong (25588, counted=20588).
+Fix? yes
+
+
+olcum/kesinti.img: ***** FILE SYSTEM WAS MODIFIED *****
+olcum/kesinti.img: 5012/25600 files (0.0% non-contiguous), 7711/25600 blocks
+>>> e2fsck cikis kodu: 1 (0=temiz, 1=duzeltildi)
+
+--- Kurtarmadan sonra ikinci kontrol:
+e2fsck 1.47.2 (1-Jan-2025)
+Pass 1: Checking inodes, blocks, and sizes
+Pass 2: Checking directory structure
+Pass 3: Checking directory connectivity
+Pass 4: Checking reference counts
+Pass 5: Checking group summary information
+olcum/kesinti.img: 5012/25600 files (0.0% non-contiguous), 7711/25600 blocks
+>>> e2fsck cikis kodu: 0 (0 = disk tutarli)
+
+--- Kurtarilan diskteki dosya sayisi:
+5000
+
+===== DENEY 2: Dolan disk =====
+dd: IO error: No space left on device
+/dev/loop1       90M   88M     0 100% /home/rabia/1-Kod/olcum/jmnt
+>>> Disk dolu: yeni 1 MB dosya yazilamadi (ENOSPC, beklenen davranis)
+>>> Yer acilinca 1 MB dosya yazildi: 1.0M
+--- Dolan diskten sonra tutarlilik kontrolu:
+e2fsck 1.47.2 (1-Jan-2025)
+Pass 1: Checking inodes, blocks, and sizes
+Pass 2: Checking directory structure
+Pass 3: Checking directory connectivity
+Pass 4: Checking reference counts
+Pass 5: Checking group summary information
+olcum/j.img: 5013/25600 files (0.0% non-contiguous), 7967/25600 blocks
+>>> e2fsck cikis kodu: 0 (0 = disk tutarli)
+
+Kayit: sonuclar/06_dayaniklilik.txt

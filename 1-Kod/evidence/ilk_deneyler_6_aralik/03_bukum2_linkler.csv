@@ -1,0 +1,4 @@
+isim,tur,inode,link_sayisi,boyut,blok_sayisi
+merhaba.txt,regular file,13,2,42,8
+sert_link.txt,regular file,13,2,42,8
+yumusak_link.txt,symbolic link,14,1,11,0

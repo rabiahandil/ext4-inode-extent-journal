@@ -1,0 +1,36 @@
+===== ADIM 1: Dizin girdisi (isim -> inode numarasi) =====
+      2   40777 (2)      0      0    4096  6-Dec-2026 16:02 .
+      2   40777 (2)      0      0    4096  6-Dec-2026 16:02 ..
+     11   40700 (2)      0      0   16384  6-Dec-2026 16:02 lost+found
+     13  100644 (1)      0      0      42  6-Dec-2026 16:02 merhaba.txt
+
+>>> merhaba.txt -> inode 13   (stat ile dogrulama: inode=13, link=1, boyut=42 bayt)
+
+===== ADIM 2: Inode icerigi (debugfs stat) =====
+Inode: 13   Type: regular    Mode:  0644   Flags: 0x80000
+Generation: 2874938904    Version: 0x00000000:00000001
+User:     0   Group:     0   Project:     0   Size: 42
+File ACL: 0
+Links: 1   Blockcount: 8
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6b155ce0:8a86a0ec -- Sun Dec  6 16:02:24 2026
+ atime: 0x6b155ce0:8a86a0ec -- Sun Dec  6 16:02:24 2026
+ mtime: 0x6b155ce0:8a86a0ec -- Sun Dec  6 16:02:24 2026
+crtime: 0x6b155ce0:8a86a0ec -- Sun Dec  6 16:02:24 2026
+Size of extra inode fields: 32
+Inode checksum: 0x0a6d3da2
+EXTENTS:
+(0):7364
+>>> inode 13 -> extent -> fiziksel blok 7364
+
+===== ADIM 3: Blogun icerigi (debugfs bd) =====
+0000  4d65 7268 6162 612c 2062 656e 2052 6162  Merhaba, ben Rab
+0020  6961 2e20 4275 2062 656e 696d 2065 7874  ia. Bu benim ext
+0040  3420 7072 6f6a 656d 2e0a 0000 0000 0000  4 projem........
+0060  0000 0000 0000 0000 0000 0000 0000 0000  ................
+
+===== ADIM 4: Dosya adi kullanmadan, diskin 7364. blogunu dogrudan okuma =====
+Merhaba, ben Rabia. Bu benim ext4 projem.
+
+
+>>> YOL: merhaba.txt -> inode 13 -> blok 7364 -> veri

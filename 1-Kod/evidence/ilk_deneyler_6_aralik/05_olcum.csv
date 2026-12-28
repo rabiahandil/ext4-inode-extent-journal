@@ -1,0 +1,11 @@
+senaryo,tekrar,extent_sayisi,okuma_ms,okuma_MBps
+temiz,1,1,36,833.3
+delikli,1,434,129,232.6
+temiz,2,1,56,535.7
+delikli,2,399,135,222.2
+temiz,3,1,70,428.6
+delikli,3,434,135,222.2
+temiz,4,1,65,461.5
+delikli,4,433,121,247.9
+temiz,5,1,38,789.5
+delikli,5,400,111,270.3

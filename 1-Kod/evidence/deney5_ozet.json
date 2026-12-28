@@ -1,0 +1,23 @@
+{
+  "elektrik_kesintisi": {
+    "tekrar": 5,
+    "tutarli": 5,
+    "needs_recovery": 5,
+    "recovering_journal": 5,
+    "kurtarilan_dosya": [
+      3000,
+      3000,
+      3000,
+      3000,
+      3000
+    ]
+  },
+  "surec_olduruldu_kill9": {
+    "tekrar": 5,
+    "tutarli": 5
+  },
+  "dolan_disk": {
+    "tekrar": 5,
+    "tutarli": 5
+  }
+}

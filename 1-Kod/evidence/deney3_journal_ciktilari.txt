@@ -1,0 +1,135 @@
+# Deney 3: Journal analizi (2026-12-16 15:59:52)
+
+$ mkfs.ext4 -F -q /home/rabia/1-Kod/calisma/ext4_test.img
+
+
+$ dumpe2fs -h /home/rabia/1-Kod/calisma/ext4_test.img
+Filesystem volume name:   <none>
+Last mounted on:          /home/rabia/1-Kod/calisma/mnt
+Filesystem UUID:          a2191d5c-bfdc-4ac7-984f-6877281a68a1
+Filesystem magic number:  0xEF53
+Filesystem revision #:    1 (dynamic)
+Filesystem features:      has_journal ext_attr resize_inode dir_index orphan_file filetype needs_recovery extent 64bit flex_bg metadata_csum_seed sparse_super large_file huge_file dir_nlink extra_isize metadata_csum orphan_present
+Filesystem flags:         signed_directory_hash
+Default mount options:    user_xattr acl
+Filesystem state:         clean
+Errors behavior:          Continue
+Filesystem OS type:       Linux
+Inode count:              51200
+Block count:              51200
+Reserved block count:     2560
+Overhead clusters:        7352
+Free blocks:              43810
+Free inodes:              51188
+First block:              0
+Block size:               4096
+Fragment size:            4096
+Group descriptor size:    64
+Reserved GDT blocks:      24
+Blocks per group:         32768
+Fragments per group:      32768
+Inodes per group:         25600
+Inode blocks per group:   1600
+Flex block group size:    16
+Filesystem created:       Wed Dec 16 15:59:52 2026
+Last mount time:          Wed Dec 16 15:59:52 2026
+Last write time:          Wed Dec 16 15:59:52 2026
+Mount count:              1
+Maximum mount count:      -1
+Last checked:             Wed Dec 16 15:59:52 2026
+Check interval:           0 (<none>)
+Lifetime writes:          245 kB
+Reserved blocks uid:      0 (user root)
+Reserved blocks gid:      0 (group root)
+First inode:              11
+Inode size:               256
+Required extra isize:     32
+Desired extra isize:      32
+Journal inode:            8
+Default directory hash:   half_md4
+Directory Hash Seed:      52515c1b-ecf3-403a-9166-d558c4b41d28
+Journal backup:           inode blocks
+Checksum type:            crc32c
+Checksum:                 0xa495a259
+Checksum seed:            0x862c13ba
+Orphan file inode:        12
+Journal features:         journal_64bit journal_checksum_v3
+Total journal size:       16M
+Total journal blocks:     4096
+Max transaction length:   4096
+Fast commit length:       0
+Journal sequence:         0x00000002
+Journal start:            1
+Journal checksum type:    crc32c
+Journal checksum:         0x68e02673
+
+dumpe2fs 1.47.2 (1-Jan-2025)
+
+$ tune2fs -l /home/rabia/1-Kod/calisma/ext4_test.img
+tune2fs 1.47.2 (1-Jan-2025)
+Filesystem volume name:   <none>
+Last mounted on:          /home/rabia/1-Kod/calisma/mnt
+Filesystem UUID:          a2191d5c-bfdc-4ac7-984f-6877281a68a1
+Filesystem magic number:  0xEF53
+Filesystem revision #:    1 (dynamic)
+Filesystem features:      has_journal ext_attr resize_inode dir_index orphan_file filetype needs_recovery extent 64bit flex_bg metadata_csum_seed sparse_super large_file huge_file dir_nlink extra_isize metadata_csum orphan_present
+Filesystem flags:         signed_directory_hash
+Default mount options:    user_xattr acl
+Filesystem state:         clean
+Errors behavior:          Continue
+Filesystem OS type:       Linux
+Inode count:              51200
+Block count:              51200
+Reserved block count:     2560
+Overhead clusters:        7352
+Free blocks:              43810
+Free inodes:              51188
+First block:              0
+Block size:               4096
+Fragment size:            4096
+Group descriptor size:    64
+Reserved GDT blocks:      24
+Blocks per group:         32768
+Fragments per group:      32768
+Inodes per group:         25600
+Inode blocks per group:   1600
+Flex block group size:    16
+Filesystem created:       Wed Dec 16 15:59:52 2026
+Last mount time:          Wed Dec 16 15:59:52 2026
+Last write time:          Wed Dec 16 15:59:52 2026
+Mount count:              1
+Maximum mount count:      -1
+Last checked:             Wed Dec 16 15:59:52 2026
+Check interval:           0 (<none>)
+Lifetime writes:          245 kB
+Reserved blocks uid:      0 (user root)
+Reserved blocks gid:      0 (group root)
+First inode:              11
+Inode size:               256
+Required extra isize:     32
+Desired extra isize:      32
+Journal inode:            8
+Default directory hash:   half_md4
+Directory Hash Seed:      52515c1b-ecf3-403a-9166-d558c4b41d28
+Journal backup:           inode blocks
+Checksum type:            crc32c
+Checksum:                 0xa495a259
+Checksum seed:            0x862c13ba
+Orphan file inode:        12
+
+$ debugfs -R 'stat <8>' /home/rabia/1-Kod/calisma/ext4_test.img
+Inode: 8   Type: regular    Mode:  0600   Flags: 0x80000
+Generation: 0    Version: 0x00000000:00000000
+User:     0   Group:     0   Project:     0   Size: 16777216
+File ACL: 0
+Links: 1   Blockcount: 32768
+Fragment:  Address: 0    Number: 0    Size: 0
+ ctime: 0x6b228b48:00000000 -- Wed Dec 16 15:59:52 2026
+ atime: 0x6b228b48:00000000 -- Wed Dec 16 15:59:52 2026
+ mtime: 0x6b228b48:00000000 -- Wed Dec 16 15:59:52 2026
+crtime: 0x6b228b48:00000000 -- Wed Dec 16 15:59:52 2026
+Size of extra inode fields: 32
+Inode checksum: 0x2051a7af
+EXTENTS:
+(0-4095):3236-7331
+

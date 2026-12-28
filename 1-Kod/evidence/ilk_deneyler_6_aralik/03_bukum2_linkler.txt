@@ -1,0 +1,31 @@
+===== 1) ls -li (ilk sutun inode numarasi, ucuncu sutun link sayisi) =====
+total 24
+13 -rw-r--r-- 2 root root    42 Dec  6 16:02 merhaba.txt
+13 -rw-r--r-- 2 root root    42 Dec  6 16:02 sert_link.txt
+14 lrwxrwxrwx 1 root root    11 Dec  6 16:02 yumusak_link.txt -> merhaba.txt
+
+===== 2) Asil dosyanin inode'u =====
+Inode: 13   Type: regular    Mode:  0644   Flags: 0x80000
+Links: 2   Blockcount: 8
+EXTENTS:
+(0):7364
+
+===== 3) Soft link'in inode'u =====
+Inode: 14   Type: symlink    Mode:  0777   Flags: 0x0
+User:     0   Group:     0   Project:     0   Size: 11
+Links: 1   Blockcount: 0
+Fragment:  Address: 0    Number: 0    Size: 0
+Fast link dest: "merhaba.txt"
+
+===== 4) Asil isim silinince =====
+total 20
+13 -rw-r--r-- 1 root root    42 Dec  6 16:02 sert_link.txt
+14 lrwxrwxrwx 1 root root    11 Dec  6 16:02 yumusak_link.txt -> merhaba.txt
+--- cat sert_link.txt:
+Merhaba, ben Rabia. Bu benim ext4 projem.
+--- cat yumusak_link.txt:
+cat: calisma/mnt/yumusak_link.txt: No such file or directory
+>>> soft link kirildi (dangling link)
+--- inode'un link sayisi:
+Inode: 13   Type: regular    Mode:  0644   Flags: 0x80000
+Links: 1   Blockcount: 8

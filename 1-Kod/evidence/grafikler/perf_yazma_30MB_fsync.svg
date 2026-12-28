@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 300" width="560" height="300" font-family="Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/><text x="280.0" y="22" text-anchor="middle" font-size="15" font-weight="bold" fill="#1B2333">yazma_30MB_fsync (n=5)</text>
+<line x1="60" x2="545" y1="250.0" y2="250.0" stroke="#E3E7EE"/><text x="54" y="254.0" text-anchor="end" font-size="10" fill="#6C7A91">0</text>
+<line x1="60" x2="545" y1="197.5" y2="197.5" stroke="#E3E7EE"/><text x="54" y="201.5" text-anchor="end" font-size="10" fill="#6C7A91">20</text>
+<line x1="60" x2="545" y1="145.0" y2="145.0" stroke="#E3E7EE"/><text x="54" y="149.0" text-anchor="end" font-size="10" fill="#6C7A91">40</text>
+<line x1="60" x2="545" y1="92.5" y2="92.5" stroke="#E3E7EE"/><text x="54" y="96.5" text-anchor="end" font-size="10" fill="#6C7A91">60</text>
+<line x1="60" x2="545" y1="40.0" y2="40.0" stroke="#E3E7EE"/><text x="54" y="44.0" text-anchor="end" font-size="10" fill="#6C7A91">80</text>
+<text x="14" y="145.0" font-size="11" fill="#6C7A91" transform="rotate(-90 14 145.0)" text-anchor="middle">ms</text>
+<rect x="77.3" y="157.5" width="61.4" height="92.5" rx="4" fill="#1D70F5"/>
+<text x="108.0" y="150.5" text-anchor="middle" font-size="11" font-weight="bold" fill="#1B2333">35.2</text><text x="108.0" y="268" text-anchor="middle" font-size="11" fill="#1B2333">T1</text>
+<rect x="173.3" y="134.9" width="61.4" height="115.1" rx="4" fill="#1D70F5"/>
+<text x="204.0" y="127.9" text-anchor="middle" font-size="11" font-weight="bold" fill="#1B2333">43.8</text><text x="204.0" y="268" text-anchor="middle" font-size="11" fill="#1B2333">T2</text>
+<rect x="269.3" y="157.6" width="61.4" height="92.4" rx="4" fill="#1D70F5"/>
+<text x="300.0" y="150.6" text-anchor="middle" font-size="11" font-weight="bold" fill="#1B2333">35.2</text><text x="300.0" y="268" text-anchor="middle" font-size="11" fill="#1B2333">T3</text>
+<rect x="365.3" y="149.5" width="61.4" height="100.5" rx="4" fill="#1D70F5"/>
+<text x="396.0" y="142.5" text-anchor="middle" font-size="11" font-weight="bold" fill="#1B2333">38.3</text><text x="396.0" y="268" text-anchor="middle" font-size="11" fill="#1B2333">T4</text>
+<rect x="461.3" y="158.3" width="61.4" height="91.7" rx="4" fill="#1D70F5"/>
+<text x="492.0" y="151.3" text-anchor="middle" font-size="11" font-weight="bold" fill="#1B2333">34.9</text><text x="492.0" y="268" text-anchor="middle" font-size="11" fill="#1B2333">T5</text>
+<line x1="60" x2="545" y1="250.0" y2="250.0" stroke="#9AA5B5"/></svg>

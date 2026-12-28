@@ -1,0 +1,24 @@
+{
+  "Journal inode": "8",
+  "Journal backup": "inode blocks",
+  "Journal features": "journal_64bit journal_checksum_v3",
+  "Total journal size": "16M",
+  "Total journal blocks": "4096",
+  "Max transaction length": "4096",
+  "Fast commit length": "0",
+  "Journal sequence": "0x00000002",
+  "Journal start": "1",
+  "Journal checksum type": "crc32c",
+  "Filesystem features": "has_journal ext_attr resize_inode dir_index orphan_file filetype needs_recovery extent 64bit flex_bg metadata_csum_seed sparse_super large_file huge_file dir_nlink extra_isize metadata_csum orphan_present",
+  "logdump_islem_sayisi": 200,
+  "logdump_ornek": [
+    "Found expected sequence 2, type 1 (descriptor block) at block 1",
+    "Found expected sequence 2, type 2 (commit block) at block 8",
+    "Found expected sequence 3, type 1 (descriptor block) at block 9",
+    "Found expected sequence 3, type 2 (commit block) at block 15",
+    "Found expected sequence 4, type 1 (descriptor block) at block 16",
+    "Found expected sequence 4, type 2 (commit block) at block 22",
+    "Found expected sequence 5, type 1 (descriptor block) at block 23",
+    "Found expected sequence 5, type 2 (commit block) at block 29"
+  ]
+}

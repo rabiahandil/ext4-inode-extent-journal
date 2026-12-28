@@ -1,0 +1,60 @@
+Tarih: 2026-12-16 15:59:44
+$ uname -a
+Linux DESKTOP-CQMU7MF 6.6.87.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun  5 18:30:46 UTC 2025 x86_64 GNU/Linux
+
+$ cat /etc/os-release
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+NAME="Ubuntu"
+VERSION_ID="26.04"
+VERSION="26.04.1 LTS (Resolute Raccoon)"
+VERSION_CODENAME=resolute
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=resolute
+LOGO=ubuntu-logo
+
+$ python3 --version
+Python 3.14.4
+
+$ nproc
+12
+
+$ free -m
+total        used        free      shared  buff/cache   available
+Mem:            7793         537        7191           3         216        7255
+Swap:           2048           0        2048
+
+$ mke2fs -V
+mke2fs 1.47.2 (1-Jan-2025)
+	Using EXT2FS Library version 1.47.2
+
+$ debugfs -V
+Using EXT2FS Library version 1.47.2
+
+$ tune2fs
+tune2fs 1.47.2 (1-Jan-2025)
+Usage: tune2fs [-c max_mounts_count] [-e errors_behavior] [-f] [-g group]
+	[-i interval[d|m|w]] [-j] [-J journal_options] [-l]
+	[-m reserved_blocks_percent] [-o [^]mount_options[,...]]
+	[-r reserved_blocks_count] [-u user] [-C mount_count]
+	[-L volume_label] [-M last_mounted_dir]
+	[-O [^]feature[,...]] [-Q quota_options]
+	[-E extended-option[,...]] [-T last_check_time] [-U UUID]
+	[-I new_inode_size] [-z undo_file] device
+
+$ filefrag -V
+filefrag 1.47.2 (1-Jan-2025)
+
+$ strace -V
+strace: komut bulunamadi
+
+$ fio --version
+fio: komut bulunamadi
+
+Sanallastirma: WSL2 (Windows Subsystem for Linux, Hyper-V tabanli hafif sanal makine)
+Araclar: mkfs.ext4=var, dumpe2fs=var, debugfs=var, tune2fs=var, filefrag=var, e2fsck=var, stat=var, strace=YOK, fio=YOK
+Root yetkisi: evet

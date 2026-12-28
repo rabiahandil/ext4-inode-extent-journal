@@ -1,0 +1,42 @@
+===== 1) 200 MB bos dosya ve ext4 bicimlendirme =====
+mke2fs 1.47.2 (1-Jan-2025)
+Discarding device blocks:     0/51200           done                            
+Creating filesystem with 51200 4k blocks and 51200 inodes
+Filesystem UUID: 04bdb279-d835-485d-84fb-47fe47d41a59
+Superblock backups stored on blocks: 
+	32768
+
+Allocating group tables: 0/2   done                            
+Writing inode tables: 0/2   done                            
+Creating journal (4096 blocks): done
+Writing superblocks and filesystem accounting information: 0/2   done
+
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/loop0      172M  152K  158M   1% /home/rabia/1-Kod/calisma/mnt
+
+===== 2) Superblock ozeti (dumpe2fs -h) =====
+Filesystem features:      has_journal ext_attr resize_inode dir_index orphan_file filetype needs_recovery extent 64bit flex_bg metadata_csum_seed sparse_super large_file huge_file dir_nlink extra_isize metadata_csum orphan_present
+Inode count:              51200
+Block count:              51200
+Block size:               4096
+Blocks per group:         32768
+Inodes per group:         25600
+Inode size:               256
+Journal inode:            8
+Journal backup:           inode blocks
+Journal features:         (none)
+
+===== 3) Blok gruplari =====
+Group descriptor size:    64
+Group 0: (Blocks 0-32767) csum 0x2106 [ITABLE_ZEROED]
+Group 1: (Blocks 32768-51199) csum 0x2177 [INODE_UNINIT, ITABLE_ZEROED]
+
+===== 4) Journal (jbd2) bilgisi =====
+Journal features:         (none)
+Total journal size:       16M
+Total journal blocks:     4096
+Max transaction length:   4096
+Fast commit length:       0
+Journal sequence:         0x00000001
+Journal start:            0
+

@@ -1,0 +1,36 @@
+{
+  "imaj": "ext4_test.img",
+  "imaj_boyutu_mb": 200.0,
+  "blok_boyutu": 4096,
+  "blok_sayisi": 51200,
+  "bos_blok": 43810,
+  "inode_sayisi": 51200,
+  "bos_inode": 51188,
+  "inode_boyutu": 256,
+  "grup_basina_blok": 32768,
+  "grup_basina_inode": 25600,
+  "journal_inode": "8",
+  "journal_boyutu": "16M",
+  "journal_ozellikleri": "(none)",
+  "ozellikler": "has_journal ext_attr resize_inode dir_index orphan_file filetype needs_recovery extent 64bit flex_bg metadata_csum_seed sparse_super large_file huge_file dir_nlink extra_isize metadata_csum orphan_present",
+  "durum": "clean",
+  "uuid": "19e9dfcd-1139-4d3f-bb3c-87869c1f7927",
+  "olusturma": "Wed Dec 16 16:00:44 2026",
+  "kullanilan_inode": 12,
+  "kullanilan_blok": 7390,
+  "gruplar": [
+    {
+      "no": 0,
+      "baslangic": 0,
+      "bitis": 32767,
+      "bayraklar": "ITABLE_ZEROED"
+    },
+    {
+      "no": 1,
+      "baslangic": 32768,
+      "bitis": 51199,
+      "bayraklar": "INODE_UNINIT, ITABLE_ZEROED"
+    }
+  ],
+  "baglama": "/dev/loop0 /home/rabia/1-Kod/calisma/mnt ext4 rw,relatime 0 0"
+}

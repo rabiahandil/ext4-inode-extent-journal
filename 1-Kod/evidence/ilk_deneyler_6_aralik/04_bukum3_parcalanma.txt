@@ -1,0 +1,41 @@
+===== 1) Diski 64 KB'lik dosyalarla doldur =====
+/dev/loop0      172M  163M     0 100% /home/rabia/1-Kod/calisma/mnt
+===== 2) Tek numaralilari sil (64 KB'lik delikler) =====
+/dev/loop0      172M   82M   76M  52% /home/rabia/1-Kod/calisma/mnt
+===== 3) Buyuk dosyalari yaz =====
+-rw-r--r-- 1 root root  30M Dec  6 16:02 calisma/mnt/buyuk1.bin
+-rw-r--r-- 1 root root  20M Dec  6 16:02 calisma/mnt/buyuk2.bin
+-rw-r--r-- 1 root root 5.0M Dec  6 16:02 calisma/mnt/orta.bin
+
+===== 4) En cok parcalanan 10 dosya (filefrag) =====
+extent_sayisi,dosya
+433,buyuk1.bin
+320,buyuk2.bin
+80,orta.bin
+1,sert_link.txt
+1,kucuk/dosya998
+1,kucuk/dosya996
+1,kucuk/dosya994
+1,kucuk/dosya992
+1,kucuk/dosya990
+1,kucuk/dosya988
+
+Teorik beklenti (boyut / 64 KB): buyuk1=480, buyuk2=320, orta=80
+Dosya sayisi: 1304, tek parcali (1 extent): 1301
+
+===== 5) Ornek extent listesi: orta.bin (ilk 8 satir) =====
+Filesystem type is: ef53
+File size of calisma/mnt/orta.bin is 5242880 (1280 blocks of 4096 bytes)
+ ext:     logical_offset:        physical_offset: length:   expected: flags:
+   0:        0..      15:      17728..     17743:     16:            
+   1:       16..      31:      17760..     17775:     16:      17744:
+   2:       32..      47:      17792..     17807:     16:      17776:
+   3:       48..      63:      17824..     17839:     16:      17808:
+   4:       64..      79:      17856..     17871:     16:      17840:
+   5:       80..      95:      17888..     17903:     16:      17872:
+   6:       96..     111:      17920..     17935:     16:      17904:
+   7:      112..     127:      17952..     17967:     16:      17936:
+   8:      128..     143:      17984..     17999:     16:      17968:
+
+===== 6) Parcalanma haritasi =====
+sonuclar/04_parcalanma_haritasi.svg olusturuldu: 34881 blok dosyalara ait

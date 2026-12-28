@@ -1,0 +1,12 @@
+{
+  "yol": {
+    "dosya": "merhaba.txt",
+    "inode": 14,
+    "blok": 7364,
+    "okunan": "Merhaba, ben Rabia. Bu benim ext4 projem.",
+    "dogrulandi": true
+  },
+  "hard_link_okundu": "Merhaba, ben Rabia. Bu benim ext4 projem.",
+  "soft_link": "kirik link: No such file or directory",
+  "inode_tekrar_kullanimi": "5/5"
+}

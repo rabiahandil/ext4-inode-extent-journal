@@ -1,0 +1,4 @@
+# EXT4 Explorer yalnizca Python 3 (>= 3.8) standart kutuphanesini kullanir; pip ile kurulacak paket yoktur.
+# Flask yerine standart kutuphanedeki http.server kullanildi (kurulum gerektirmez, cevrimdisi calisir).
+# Sistem araclari (apt): e2fsprogs (mkfs.ext4, dumpe2fs, debugfs, tune2fs, e2fsck, filefrag), coreutils (stat)
+# Istege bagli: strace, fio  ->  sudo bash scripts/kurulum.sh

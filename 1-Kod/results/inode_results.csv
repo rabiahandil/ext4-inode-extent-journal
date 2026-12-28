@@ -1,0 +1,15 @@
+deney,tekrar,dosya,inode,tur,boyut_bayt,izinler,uid,gid,link_sayisi,blok_512,mtime,ctime,extent_sayisi,ilk_fiziksel_blok,not
+dosya_metadata,1,bos.txt,13,normal dosya,0,0o644,0,0,1,0,2026-12-16 15:59:44,2026-12-16 15:59:44,0,,
+dosya_metadata,1,merhaba.txt,14,normal dosya,42,0o644,0,0,1,8,2026-12-16 15:59:44,2026-12-16 15:59:44,1,7364,"blok 7364 dogrudan okundu: 'Merhaba, ben Rabia. Bu benim ext4 projem.' (icerik ayni)"
+dosya_metadata,1,kucuk.txt,15,normal dosya,100,0o644,0,0,1,8,2026-12-16 15:59:44,2026-12-16 15:59:44,1,7365,
+dosya_metadata,1,orta.bin,16,normal dosya,10240,0o644,0,0,1,24,2026-12-16 15:59:44,2026-12-16 15:59:44,1,33280,
+dosya_metadata,1,buyuk.bin,17,normal dosya,1048576,0o644,0,0,1,2048,2026-12-16 15:59:44,2026-12-16 15:59:44,1,33024,
+link,1,merhaba.txt,14,normal dosya,42,0o644,0,0,2,8,2026-12-16 15:59:44,2026-12-16 15:59:44,1,,
+link,1,sert_link.txt,14,normal dosya,42,0o644,0,0,2,8,2026-12-16 15:59:44,2026-12-16 15:59:44,1,,
+link,1,yumusak_link.txt,18,sembolik link,11,0o777,0,0,1,0,2026-12-16 15:59:44,2026-12-16 15:59:44,0,,fast symlink -> merhaba.txt
+asil_isim_silindi,1,sert_link.txt,14,,,,,,1,,,,,,"hard link okundu: 'Merhaba, ben Rabia. Bu benim ext4 projem.'; soft link: kirik link: No such file or directory"
+sil_yeniden_olustur,1,dongu_1.bin -> yeni_1.bin,19,,,,,,,,,,,,"silinen inode 19, yeni dosyanin inode'u 19: AYNI numara tekrar kullanildi"
+sil_yeniden_olustur,2,dongu_2.bin -> yeni_2.bin,20,,,,,,,,,,,,"silinen inode 20, yeni dosyanin inode'u 20: AYNI numara tekrar kullanildi"
+sil_yeniden_olustur,3,dongu_3.bin -> yeni_3.bin,21,,,,,,,,,,,,"silinen inode 21, yeni dosyanin inode'u 21: AYNI numara tekrar kullanildi"
+sil_yeniden_olustur,4,dongu_4.bin -> yeni_4.bin,22,,,,,,,,,,,,"silinen inode 22, yeni dosyanin inode'u 22: AYNI numara tekrar kullanildi"
+sil_yeniden_olustur,5,dongu_5.bin -> yeni_5.bin,23,,,,,,,,,,,,"silinen inode 23, yeni dosyanin inode'u 23: AYNI numara tekrar kullanildi"

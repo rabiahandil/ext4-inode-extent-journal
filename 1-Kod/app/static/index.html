@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EXT4 Explorer – Inode, Extent &amp; Journal Analyzer</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div class="marka">
+    <div class="logo"><i class="k"></i><i class="g"></i><i class="m"></i><i class="g"></i><i class="y"></i></div>
+    <div><h1>EXT4 Explorer</h1><div class="alt">Inode, Extent &amp; Journal Analyzer · BMU1301 İşletim Sistemleri</div></div>
+  </div>
+  <nav id="sekmeler"></nav>
+  <div class="durumlar"><span id="d-kok" class="rozet">…</span><span id="d-disk" class="rozet">…</span></div>
+</header>
+<div class="duzen">
+  <main id="ana"><p class="yuk">Yükleniyor…</p></main>
+  <aside id="panel">
+    <div class="panel-bas"><b>Çalıştırılan komutlar</b><button id="panel-kapa" title="Paneli gizle">⟩</button></div>
+    <div class="panel-not">Uygulamanın arka planda çalıştırdığı gerçek Linux komutları ve çıktıları (en yeni üstte).</div>
+    <div id="calisan" class="calisan gizli"></div>
+    <div id="komutlar"></div>
+  </aside>
+</div>
+<button id="panel-ac" class="gizli" title="Komut panelini aç">⟨ Komutlar</button>
+<div id="bildirim" class="bildirim gizli"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

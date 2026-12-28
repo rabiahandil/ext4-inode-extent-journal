@@ -1,0 +1,16 @@
+test,tekrar,needs_recovery,journal_islem_sayisi,recovering_journal,e2fsck_1_kod,e2fsck_2_kod,kurtarilan_dosya,kalan_boyut_MB,enospc_alindi,doluyken_1MB_yazildi,yer_acilinca_yazildi,sonuc
+elektrik_kesintisi,1,True,26,True,1,0,3000,,,,,tutarli
+surec_olduruldu_kill9,1,,,,,0,,30.0,,,,tutarli
+dolan_disk,1,,,,,0,,,True,False,True,tutarli
+elektrik_kesintisi,2,True,6,True,1,0,3000,,,,,tutarli
+surec_olduruldu_kill9,2,,,,,0,,32.0,,,,tutarli
+dolan_disk,2,,,,,0,,,True,False,True,tutarli
+elektrik_kesintisi,3,True,23,True,1,0,3000,,,,,tutarli
+surec_olduruldu_kill9,3,,,,,0,,31.0,,,,tutarli
+dolan_disk,3,,,,,0,,,True,False,True,tutarli
+elektrik_kesintisi,4,True,5,True,1,0,3000,,,,,tutarli
+surec_olduruldu_kill9,4,,,,,0,,32.0,,,,tutarli
+dolan_disk,4,,,,,0,,,True,False,True,tutarli
+elektrik_kesintisi,5,True,31,True,1,0,3000,,,,,tutarli
+surec_olduruldu_kill9,5,,,,,0,,30.8,,,,tutarli
+dolan_disk,5,,,,,0,,,True,False,True,tutarli

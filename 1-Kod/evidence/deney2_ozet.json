@@ -1,0 +1,86 @@
+{
+  "delikli_disk": {
+    "dosya_sayisi": 2673,
+    "dolu_yuzde": 98,
+    "delikli_yuzde": 49
+  },
+  "kucuk_dosya_sayisi": 1337,
+  "dosyalar": [
+    {
+      "senaryo": "bitisik",
+      "dosya": "kucuk_4KB.bin",
+      "boyut_bayt": 4096,
+      "extent_sayisi": 1,
+      "teorik_64KB": "",
+      "ilk_fiziksel_blok": 7364
+    },
+    {
+      "senaryo": "bitisik",
+      "dosya": "orta_1MB.bin",
+      "boyut_bayt": 1048576,
+      "extent_sayisi": 1,
+      "teorik_64KB": "",
+      "ilk_fiziksel_blok": 33024
+    },
+    {
+      "senaryo": "bitisik",
+      "dosya": "buyuk_30MB.bin",
+      "boyut_bayt": 31457280,
+      "extent_sayisi": 1,
+      "teorik_64KB": "",
+      "ilk_fiziksel_blok": 34816
+    },
+    {
+      "senaryo": "parcali",
+      "dosya": "buyuk1_30MB.bin",
+      "boyut_bayt": 31457280,
+      "extent_sayisi": 430,
+      "teorik_64KB": 480,
+      "ilk_fiziksel_blok": 7373
+    },
+    {
+      "senaryo": "parcali",
+      "dosya": "buyuk2_20MB.bin",
+      "boyut_bayt": 20971520,
+      "extent_sayisi": 320,
+      "teorik_64KB": 320,
+      "ilk_fiziksel_blok": 39520
+    },
+    {
+      "senaryo": "parcali",
+      "dosya": "orta_5MB.bin",
+      "boyut_bayt": 5242880,
+      "extent_sayisi": 80,
+      "teorik_64KB": 80,
+      "ilk_fiziksel_blok": 17312
+    }
+  ],
+  "okuma_bitisik_ms": {
+    "n": 5,
+    "ortalama": 44.572,
+    "std_sapma": 22.083,
+    "min": 29.858,
+    "max": 82.267
+  },
+  "okuma_parcali_ms": {
+    "n": 5,
+    "ortalama": 268.671,
+    "std_sapma": 85.222,
+    "min": 133.814,
+    "max": 362.482
+  },
+  "extent_bitisik": {
+    "n": 5,
+    "ortalama": 1.0,
+    "std_sapma": 0.0,
+    "min": 1.0,
+    "max": 1.0
+  },
+  "extent_parcali": {
+    "n": 5,
+    "ortalama": 464.4,
+    "std_sapma": 9.072,
+    "min": 457.0,
+    "max": 480.0
+  }
+}

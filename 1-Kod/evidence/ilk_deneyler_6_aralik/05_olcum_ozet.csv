@@ -1,0 +1,7 @@
+senaryo,olcum,n,ortalama,std_sapma,birim
+temiz,extent_sayisi,5,1.0,0.0,adet
+temiz,okuma_ms,5,53.0,15.5,ms
+temiz,okuma_MBps,5,609.7,188.8,MB/s
+delikli,extent_sayisi,5,420.0,18.7,adet
+delikli,okuma_ms,5,126.2,10.3,ms
+delikli,okuma_MBps,5,239.0,20.4,MB/s

@@ -1,0 +1,7 @@
+senaryo,dosya,boyut_bayt,extent_sayisi,teorik_64KB,ilk_fiziksel_blok
+bitisik,kucuk_4KB.bin,4096,1,,7364
+bitisik,orta_1MB.bin,1048576,1,,33024
+bitisik,buyuk_30MB.bin,31457280,1,,34816
+parcali,buyuk1_30MB.bin,31457280,430,480,7373
+parcali,buyuk2_20MB.bin,20971520,320,320,39520
+parcali,orta_5MB.bin,5242880,80,80,17312

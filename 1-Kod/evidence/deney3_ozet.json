@@ -1,0 +1,92 @@
+{
+  "yapilandirma": {
+    "Journal inode": "8",
+    "Journal backup": "inode blocks",
+    "Journal features": "journal_64bit journal_checksum_v3",
+    "Total journal size": "16M",
+    "Total journal blocks": "4096",
+    "Max transaction length": "4096",
+    "Fast commit length": "0",
+    "Journal sequence": "0x00000002",
+    "Journal start": "1",
+    "Journal checksum type": "crc32c",
+    "Filesystem features": "has_journal ext_attr resize_inode dir_index orphan_file filetype needs_recovery extent 64bit flex_bg metadata_csum_seed sparse_super large_file huge_file dir_nlink extra_isize metadata_csum orphan_present",
+    "logdump_islem_sayisi": 200,
+    "logdump_ornek": [
+      "Found expected sequence 2, type 1 (descriptor block) at block 1",
+      "Found expected sequence 2, type 2 (commit block) at block 8",
+      "Found expected sequence 3, type 1 (descriptor block) at block 9",
+      "Found expected sequence 3, type 2 (commit block) at block 15",
+      "Found expected sequence 4, type 1 (descriptor block) at block 16",
+      "Found expected sequence 4, type 2 (commit block) at block 22",
+      "Found expected sequence 5, type 1 (descriptor block) at block 23",
+      "Found expected sequence 5, type 2 (commit block) at block 29"
+    ]
+  },
+  "modlar": {
+    "ordered": {
+      "kucuk": {
+        "n": 5,
+        "ortalama": 1417.477,
+        "std_sapma": 76.463,
+        "min": 1346.274,
+        "max": 1539.923
+      },
+      "buyuk": {
+        "n": 5,
+        "ortalama": 32.984,
+        "std_sapma": 12.503,
+        "min": 24.817,
+        "max": 55.135
+      }
+    },
+    "writeback": {
+      "kucuk": {
+        "n": 5,
+        "ortalama": 1375.756,
+        "std_sapma": 35.91,
+        "min": 1344.604,
+        "max": 1419.48
+      },
+      "buyuk": {
+        "n": 5,
+        "ortalama": 30.562,
+        "std_sapma": 2.547,
+        "min": 27.189,
+        "max": 33.852
+      }
+    },
+    "journal": {
+      "kucuk": {
+        "n": 5,
+        "ortalama": 1976.5,
+        "std_sapma": 61.927,
+        "min": 1936.044,
+        "max": 2080.804
+      },
+      "buyuk": {
+        "n": 5,
+        "ortalama": 854.571,
+        "std_sapma": 27.305,
+        "min": 827.227,
+        "max": 890.296
+      }
+    },
+    "journal_yok": {
+      "kucuk": {
+        "n": 5,
+        "ortalama": 704.894,
+        "std_sapma": 22.545,
+        "min": 684.048,
+        "max": 740.997
+      },
+      "buyuk": {
+        "n": 5,
+        "ortalama": 25.004,
+        "std_sapma": 1.788,
+        "min": 23.103,
+        "max": 26.922
+      }
+    }
+  }
+}

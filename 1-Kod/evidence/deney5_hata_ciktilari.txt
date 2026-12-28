@@ -1,0 +1,29 @@
+# Deney 5: Hata ve dayaniklilik (2026-12-16 16:00:32)
+
+$ e2fsck -fy /home/rabia/1-Kod/calisma/kesinti.img
+/home/rabia/1-Kod/calisma/kesinti.img: recovering journal
+Pass 1: Checking inodes, blocks, and sizes
+Pass 2: Checking directory structure
+Pass 3: Checking directory connectivity
+Pass 4: Checking reference counts
+Pass 5: Checking group summary information
+Free blocks count wrong (22922, counted=19905).
+Fix? yes
+
+Free inodes count wrong (25588, counted=22588).
+Fix? yes
+
+
+/home/rabia/1-Kod/calisma/kesinti.img: ***** FILE SYSTEM WAS MODIFIED *****
+/home/rabia/1-Kod/calisma/kesinti.img: 3012/25600 files (0.1% non-contiguous), 5695/25600 blocks
+e2fsck 1.47.2 (1-Jan-2025)
+
+$ e2fsck -fn /home/rabia/1-Kod/calisma/ext4_test.img
+Pass 1: Checking inodes, blocks, and sizes
+Pass 2: Checking directory structure
+Pass 3: Checking directory connectivity
+Pass 4: Checking reference counts
+Pass 5: Checking group summary information
+/home/rabia/1-Kod/calisma/ext4_test.img: 13/25600 files (7.7% non-contiguous), 10358/25600 blocks
+e2fsck 1.47.2 (1-Jan-2025)
+
