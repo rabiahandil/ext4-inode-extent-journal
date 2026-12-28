@@ -63,7 +63,6 @@ Yalnızca Python 3 standart kütüphanesi kullanılır; `pip` ile kurulacak pake
   results/      ölçüm sonuçları (CSV)
   evidence/     komut çıktıları, sistem bilgisi, logdump, e2fsck, strace, fio, grafikler
   screenshots/  uygulamanın ekran görüntüleri
-2-Rapor/        proje raporu (PDF)
 3-Sunum/        sunum (PPTX, PDF)
 ```
 
